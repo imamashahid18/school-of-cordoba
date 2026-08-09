@@ -1,0 +1,2409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="International School of Cordoba - Quality education from Grade 1 to Grade 7 in Muridke, Pakistan.">
+
+    <meta name="keywords"
+        content="International School of Cordoba, Cordoba School, Muridke School, Grade 1 to 7, School in Muridke">
+
+    <meta name="author" content="International School of Cordoba">
+
+    <title>International School of Cordoba | Muridke</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+
+        /* =====================================================
+           GLOBAL STYLES
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            color: #26364a;
+            background: #ffffff;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        :root {
+            --primary: #123f70;
+            --primary-dark: #092c50;
+            --blue: #1d5b91;
+            --light-blue: #eaf4fb;
+            --very-light-blue: #f5f9fc;
+            --grey: #687687;
+            --dark-grey: #344456;
+            --light-grey: #eef1f4;
+            --white: #ffffff;
+            --dark: #132238;
+            --border: #dfe6ed;
+            --shadow: 0 15px 45px rgba(18, 63, 112, 0.10);
+            --transition: all 0.35s ease;
+        }
+
+        .container {
+            width: min(1180px, 90%);
+            margin: auto;
+        }
+
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-light {
+            background: var(--very-light-blue);
+        }
+
+        .section-title {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 55px;
+        }
+
+        .section-title span {
+            display: inline-block;
+            color: var(--blue);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .section-title h2 {
+            font-family: "Playfair Display", serif;
+            color: var(--dark);
+            font-size: clamp(32px, 4vw, 48px);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .section-title p {
+            color: var(--grey);
+            font-size: 16px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 25px;
+            background: var(--primary);
+            color: white;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: var(--transition);
+            border: 2px solid var(--primary);
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .btn-light {
+            background: white;
+            color: var(--primary);
+            border-color: white;
+        }
+
+        .btn-light:hover {
+            background: transparent;
+            color: white;
+        }
+
+
+        /* =====================================================
+           TOP BISMILLAH BAR
+        ===================================================== */
+
+        .bismillah {
+            background: #f1f4f7;
+            color: var(--primary);
+            text-align: center;
+            padding: 10px;
+            font-family: serif;
+            font-size: 21px;
+            border-bottom: 1px solid #dce3e9;
+        }
+
+
+        /* =====================================================
+           NAVBAR
+        ===================================================== */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,0.97);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-area img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+        }
+
+        .logo-text {
+            line-height: 1.2;
+        }
+
+        .logo-text strong {
+            display: block;
+            font-size: 17px;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .logo-text small {
+            color: var(--grey);
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--dark-grey);
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .nav-links a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 0;
+            height: 2px;
+            background: var(--blue);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .menu-btn {
+            display: none;
+            width: 43px;
+            height: 43px;
+            border: none;
+            background: var(--light-blue);
+            color: var(--primary);
+            border-radius: 8px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+            min-height: 700px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(7, 30, 54, 0.92) 0%,
+                    rgba(12, 52, 87, 0.78) 48%,
+                    rgba(12, 52, 87, 0.20) 100%
+                ),
+                url("cordoba.jpg") center/cover no-repeat;
+        }
+
+        .hero-content {
+            max-width: 700px;
+            color: white;
+            padding: 80px 0;
+        }
+
+        .hero-logo {
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
+            background: white;
+            border-radius: 50%;
+            padding: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .hero-content .tag {
+            display: inline-block;
+            background: rgba(255,255,255,0.14);
+            border: 1px solid rgba(255,255,255,0.25);
+            padding: 7px 14px;
+            border-radius: 30px;
+            font-size: 13px;
+            letter-spacing: 1px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(40px, 6vw, 70px);
+            line-height: 1.08;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #bcd8ee;
+        }
+
+        .hero p {
+            max-width: 620px;
+            color: #e8f1f8;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .hero-info {
+            position: absolute;
+            bottom: 30px;
+            right: 5%;
+            display: flex;
+            gap: 15px;
+        }
+
+        .hero-info-card {
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.25);
+            backdrop-filter: blur(10px);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .hero-info-card strong {
+            display: block;
+            font-size: 23px;
+        }
+
+        .hero-info-card small {
+            font-size: 11px;
+            color: #d7e6f2;
+        }
+
+
+        /* =====================================================
+           WELCOME
+        ===================================================== */
+
+        .welcome-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .welcome-image {
+            position: relative;
+        }
+
+        .welcome-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 18px;
+            box-shadow: var(--shadow);
+        }
+
+        .experience-card {
+            position: absolute;
+            right: -25px;
+            bottom: 30px;
+            background: var(--primary);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            width: 180px;
+            box-shadow: var(--shadow);
+        }
+
+        .experience-card strong {
+            font-size: 32px;
+            display: block;
+        }
+
+        .welcome-content span {
+            color: var(--blue);
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .welcome-content h2 {
+            font-family: "Playfair Display", serif;
+            font-size: 42px;
+            line-height: 1.2;
+            color: var(--dark);
+            margin: 10px 0 20px;
+        }
+
+        .welcome-content p {
+            color: var(--grey);
+            margin-bottom: 18px;
+        }
+
+        .check-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin: 25px 0 30px;
+        }
+
+        .check-list li {
+            font-size: 14px;
+            color: var(--dark-grey);
+        }
+
+        .check-list i {
+            color: var(--blue);
+            margin-right: 8px;
+        }
+
+
+        /* =====================================================
+           WHY CHOOSE US
+        ===================================================== */
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .feature-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            padding: 35px 28px;
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow);
+            border-color: #c9ddeb;
+        }
+
+        .feature-icon {
+            width: 58px;
+            height: 58px;
+            display: grid;
+            place-items: center;
+            background: var(--light-blue);
+            color: var(--primary);
+            border-radius: 12px;
+            font-size: 23px;
+            margin-bottom: 22px;
+        }
+
+        .feature-card h3 {
+            color: var(--dark);
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        .feature-card p {
+            color: var(--grey);
+            font-size: 14px;
+        }
+
+
+        /* =====================================================
+           ACADEMIC LEVELS
+        ===================================================== */
+
+        .grades-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .grade-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+        }
+
+        .grade-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow);
+        }
+
+        .grade-card img {
+            height: 190px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .grade-content {
+            padding: 20px;
+        }
+
+        .grade-content span {
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .grade-content h3 {
+            margin-top: 5px;
+            color: var(--dark);
+            font-size: 20px;
+        }
+
+
+        /* =====================================================
+           ACADEMICS SUBJECTS
+        ===================================================== */
+
+        .subjects-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .subject-card {
+            padding: 28px 20px;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            background: white;
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .subject-card:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-6px);
+        }
+
+        .subject-card i {
+            font-size: 28px;
+            color: var(--blue);
+            margin-bottom: 14px;
+        }
+
+        .subject-card:hover i {
+            color: white;
+        }
+
+        .subject-card h3 {
+            font-size: 16px;
+        }
+
+
+        /* =====================================================
+           LEARNING ENVIRONMENT
+        ===================================================== */
+
+        .environment {
+            background: var(--primary);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .environment::before {
+            content: "";
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 50%;
+            top: -200px;
+            right: -100px;
+        }
+
+        .environment-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .environment-image img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 18px;
+        }
+
+        .environment-content span {
+            color: #b9d8ed;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .environment-content h2 {
+            font-family: "Playfair Display", serif;
+            font-size: 43px;
+            line-height: 1.2;
+            margin: 12px 0 20px;
+        }
+
+        .environment-content p {
+            color: #d5e3ee;
+            margin-bottom: 25px;
+        }
+
+        .environment-points {
+            display: grid;
+            gap: 15px;
+        }
+
+        .environment-points div {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .environment-points i {
+            margin-top: 5px;
+            color: #bcd8ee;
+        }
+
+
+        /* =====================================================
+           ACTIVITIES
+        ===================================================== */
+
+        .activity-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .activity-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            min-height: 280px;
+        }
+
+        .activity-card img {
+            width: 100%;
+            height: 100%;
+            min-height: 280px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .activity-card:hover img {
+            transform: scale(1.08);
+        }
+
+        .activity-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: flex-end;
+            padding: 22px;
+            background: linear-gradient(
+                transparent 35%,
+                rgba(7,28,49,0.9)
+            );
+            color: white;
+        }
+
+        .activity-overlay h3 {
+            font-size: 19px;
+        }
+
+
+        /* =====================================================
+           GALLERY
+        ===================================================== */
+
+        .gallery-grid {
+            columns: 3 280px;
+            column-gap: 15px;
+        }
+
+        .gallery-item {
+            break-inside: avoid;
+            margin-bottom: 15px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.06);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: auto 0 0;
+            padding: 30px 18px 18px;
+            color: white;
+            background: linear-gradient(transparent, rgba(7,28,49,0.85));
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+
+        /* =====================================================
+           CONTACT
+        ===================================================== */
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 30px;
+        }
+
+        .contact-info {
+            background: var(--primary);
+            color: white;
+            padding: 40px;
+            border-radius: 18px;
+        }
+
+        .contact-info h2 {
+            font-family: "Playfair Display", serif;
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .contact-info > p {
+            color: #d5e3ee;
+            margin-bottom: 30px;
+        }
+
+        .contact-detail {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 23px;
+        }
+
+        .contact-detail i {
+            width: 45px;
+            height: 45px;
+            display: grid;
+            place-items: center;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.1);
+            color: #c2dced;
+            flex-shrink: 0;
+        }
+
+        .contact-detail strong {
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        .contact-detail span,
+        .contact-detail a {
+            color: #d5e3ee;
+            font-size: 14px;
+        }
+
+        .map-box {
+            min-height: 480px;
+            border-radius: 18px;
+            overflow: hidden;
+            position: relative;
+            background:
+                linear-gradient(
+                    rgba(232,239,244,0.86),
+                    rgba(232,239,244,0.86)
+                ),
+                repeating-linear-gradient(
+                    45deg,
+                    #d7e0e7,
+                    #d7e0e7 2px,
+                    transparent 2px,
+                    transparent 35px
+                );
+            border: 1px solid var(--border);
+        }
+
+        .map-content {
+            position: absolute;
+            inset: 0;
+            display: grid;
+            place-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .map-pin {
+            width: 70px;
+            height: 70px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            font-size: 27px;
+            margin: auto auto 15px;
+            box-shadow: 0 10px 25px rgba(18,63,112,0.25);
+        }
+
+        .map-content h3 {
+            color: var(--dark);
+            font-size: 25px;
+        }
+
+        .map-content p {
+            color: var(--grey);
+            margin: 10px 0 20px;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+            background: #0b243e;
+            color: white;
+            padding: 70px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 45px;
+            padding-bottom: 45px;
+        }
+
+        .footer-brand img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            background: white;
+            border-radius: 50%;
+            padding: 5px;
+            margin-bottom: 15px;
+        }
+
+        .footer-brand h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 23px;
+            margin-bottom: 10px;
+        }
+
+        .footer-brand p {
+            color: #b9cad8;
+            font-size: 14px;
+            max-width: 340px;
+        }
+
+        .footer-col h4 {
+            margin-bottom: 18px;
+            font-size: 16px;
+        }
+
+        .footer-col a {
+            display: block;
+            color: #b9cad8;
+            font-size: 14px;
+            margin-bottom: 10px;
+            transition: var(--transition);
+        }
+
+        .footer-col a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .footer-contact p {
+            color: #b9cad8;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .footer-contact i {
+            width: 20px;
+            color: #c4dced;
+            margin-right: 7px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.12);
+            padding-top: 22px;
+            text-align: center;
+            color: #91a7b9;
+            font-size: 13px;
+        }
+
+
+        /* =====================================================
+           BACK TO TOP
+        ===================================================== */
+
+        #backTop {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            width: 45px;
+            height: 45px;
+            border: none;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            cursor: pointer;
+            display: none;
+            z-index: 999;
+            box-shadow: var(--shadow);
+        }
+
+        #backTop.show {
+            display: block;
+        }
+
+
+        /* =====================================================
+           ANIMATIONS
+        ===================================================== */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 1000px) {
+
+            .nav-links {
+                gap: 17px;
+            }
+
+            .grades-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .subjects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .activity-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero-info {
+                display: none;
+            }
+        }
+
+
+        @media (max-width: 800px) {
+
+            .navbar {
+                height: 72px;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 72px;
+                left: 0;
+                width: 100%;
+                background: white;
+                border-top: 1px solid var(--border);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 20px 5%;
+                gap: 18px;
+                display: none;
+                box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .welcome-grid,
+            .environment-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .welcome-image img {
+                height: 400px;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .section {
+                padding: 75px 0;
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .bismillah {
+                font-size: 17px;
+            }
+
+            .logo-text strong {
+                font-size: 13px;
+            }
+
+            .logo-text small {
+                font-size: 9px;
+            }
+
+            .logo-area img {
+                width: 48px;
+                height: 48px;
+            }
+
+            .hero {
+                min-height: 650px;
+            }
+
+            .hero-content {
+                padding: 50px 0;
+            }
+
+            .hero-logo {
+                width: 75px;
+                height: 75px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            .feature-grid,
+            .grades-grid,
+            .subjects-grid,
+            .activity-grid,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .check-list {
+                grid-template-columns: 1fr;
+            }
+
+            .welcome-content h2,
+            .environment-content h2 {
+                font-size: 34px;
+            }
+
+            .experience-card {
+                right: 15px;
+                bottom: 15px;
+            }
+
+            .contact-info {
+                padding: 30px 22px;
+            }
+
+            .map-box {
+                min-height: 350px;
+            }
+
+            .footer-grid {
+                gap: 30px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         BISMILLAH
+    ====================================================== -->
+
+    <div class="bismillah">
+        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+    </div>
+
+
+    <!-- =====================================================
+         NAVIGATION
+    ====================================================== -->
+
+    <header>
+
+        <div class="container navbar">
+
+            <a href="#home" class="logo-area">
+
+                <img src="cordoba1.jpg"
+                     alt="International School of Cordoba Logo">
+
+                <div class="logo-text">
+                    <strong>International School</strong>
+                    <small>OF CORDOBA • MURIDKE</small>
+                </div>
+
+            </a>
+
+
+            <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About Us</a>
+
+                <a href="#academics">Academics</a>
+
+                <a href="#activities">Activities</a>
+
+                <a href="#gallery">Gallery</a>
+
+                <a href="#contact">Contact Us</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- =====================================================
+             HERO
+        ====================================================== -->
+
+        <section class="hero" id="home">
+
+            <div class="container">
+
+                <div class="hero-content reveal">
+
+                    <img src="cordoba1.jpg"
+                         alt="Cordoba School Logo"
+                         class="hero-logo">
+
+                    <div class="tag">
+                        QUALITY EDUCATION • CHARACTER • CONFIDENCE
+                    </div>
+
+                    <h1>
+                        International School
+                        <span>of Cordoba</span>
+                    </h1>
+
+                    <p>
+                        Nurturing today's learners into tomorrow's confident,
+                        creative and responsible leaders through quality
+                        education and a supportive learning environment.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#about" class="btn btn-light">
+                            Explore Our School
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#contact" class="btn">
+                            Contact Us
+                            <i class="fas fa-envelope"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-info">
+
+                <div class="hero-info-card">
+                    <strong>1–7</strong>
+                    <small>GRADE LEVELS</small>
+                </div>
+
+                <div class="hero-info-card">
+                    <strong>Modern</strong>
+                    <small>LEARNING</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             WELCOME / ABOUT
+        ====================================================== -->
+
+        <section class="section" id="about">
+
+            <div class="container welcome-grid">
+
+                <div class="welcome-image reveal">
+
+                    <img src="cordoba.jpg"
+                         alt="International School of Cordoba Building">
+
+                    <div class="experience-card">
+                        <strong>1–7</strong>
+                        <span>Grades focused on strong foundations.</span>
+                    </div>
+
+                </div>
+
+
+                <div class="welcome-content reveal">
+
+                    <span>Welcome to Cordoba</span>
+
+                    <h2>
+                        Building Bright Minds for a Better Tomorrow
+                    </h2>
+
+                    <p>
+                        International School of Cordoba is committed to
+                        providing a positive, respectful and inspiring
+                        educational environment for young learners.
+                    </p>
+
+                    <p>
+                        We believe education is more than textbooks.
+                        Our approach encourages curiosity, creativity,
+                        confidence, discipline and a love for learning.
+                    </p>
+
+
+                    <ul class="check-list">
+
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Quality Education
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Character Development
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Creative Learning
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Student Confidence
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Critical Thinking
+                        </li>
+
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            Modern Education
+                        </li>
+
+                    </ul>
+
+
+                    <a href="#academics" class="btn">
+                        Discover Academics
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             WHY CHOOSE US
+        ====================================================== -->
+
+        <section class="section section-light">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>Our Difference</span>
+
+                    <h2>
+                        Why Choose International School of Cordoba?
+                    </h2>
+
+                    <p>
+                        A learning environment designed to help students
+                        grow academically, creatively and personally.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-grid">
+
+                    <div class="feature-card reveal">
+
+                        <div class="feature-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+
+                        <h3>Quality Education</h3>
+
+                        <p>
+                            We focus on strong academic foundations and
+                            meaningful learning experiences for every student.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card reveal">
+
+                        <div class="feature-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+
+                        <h3>Creative Thinking</h3>
+
+                        <p>
+                            Students are encouraged to explore ideas,
+                            ask questions and develop creative solutions.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card reveal">
+
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+
+                        <h3>Student-Centered Learning</h3>
+
+                        <p>
+                            We create an encouraging environment where
+                            students can participate, collaborate and grow.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card reveal">
+
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+
+                        <h3>Character Building</h3>
+
+                        <p>
+                            We value discipline, respect, responsibility
+                            and positive character development.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card reveal">
+
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+
+                        <h3>Critical Thinking</h3>
+
+                        <p>
+                            Learning activities encourage students to think
+                            independently and understand concepts deeply.
+                        </p>
+
+                    </div>
+
+
+                    <div class="feature-card reveal">
+
+                        <div class="feature-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+
+                        <h3>Confidence</h3>
+
+                        <p>
+                            We help students become confident learners who
+                            are prepared for future opportunities.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             ACADEMIC LEVELS
+        ====================================================== -->
+
+        <section class="section" id="academics">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>Academic Levels</span>
+
+                    <h2>
+                        Learning from Grade 1 to Grade 7
+                    </h2>
+
+                    <p>
+                        Our academic journey focuses on developing strong
+                        foundations while making learning engaging and meaningful.
+                    </p>
+
+                </div>
+
+
+                <div class="grades-grid">
+
+
+                    <div class="grade-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=85"
+                            alt="Young students learning">
+
+                        <div class="grade-content">
+                            <span>Foundation Level</span>
+                            <h3>Grade 1</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="grade-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=85"
+                            alt="Students studying in classroom">
+
+                        <div class="grade-content">
+                            <span>Primary Level</span>
+                            <h3>Grade 2</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="grade-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=85"
+                            alt="Teacher with students">
+
+                        <div class="grade-content">
+                            <span>Primary Level</span>
+                            <h3>Grade 3</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="grade-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=700&q=85"
+                            alt="School classroom">
+
+                        <div class="grade-content">
+                            <span>Primary Level</span>
+                            <h3>Grade 4</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="grade-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=85"
+                            alt="Student learning">
+
+                        <div class="grade-content">
+                            <span>Middle Level</span>
+                            <h3>Grade 5</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="grade-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=85"
+                            alt="Students in classroom">
+
+                        <div class="grade-content">
+                            <span>Middle Level</span>
+                            <h3>Grade 6</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="grade-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=700&q=85"
+                            alt="Students learning together">
+
+                        <div class="grade-content">
+                            <span>Middle Level</span>
+                            <h3>Grade 7</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="grade-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=85"
+                            alt="Teacher teaching students">
+
+                        <div class="grade-content">
+                            <span>Our Learning Journey</span>
+                            <h3>Grades 1–7</h3>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             SUBJECTS
+        ====================================================== -->
+
+        <section class="section section-light">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>Academics</span>
+
+                    <h2>
+                        Developing Knowledge Across Every Subject
+                    </h2>
+
+                    <p>
+                        Students receive a balanced educational experience
+                        across academic and creative areas.
+                    </p>
+
+                </div>
+
+
+                <div class="subjects-grid">
+
+                    <div class="subject-card reveal">
+                        <i class="fas fa-language"></i>
+                        <h3>English</h3>
+                    </div>
+
+                    <div class="subject-card reveal">
+                        <i class="fas fa-calculator"></i>
+                        <h3>Mathematics</h3>
+                    </div>
+
+                    <div class="subject-card reveal">
+                        <i class="fas fa-flask"></i>
+                        <h3>Science</h3>
+                    </div>
+
+                    <div class="subject-card reveal">
+                        <i class="fas fa-computer"></i>
+                        <h3>Computer Studies</h3>
+                    </div>
+
+                    <div class="subject-card reveal">
+                        <i class="fas fa-globe"></i>
+                        <h3>Social Studies</h3>
+                    </div>
+
+                    <div class="subject-card reveal">
+                        <i class="fas fa-book"></i>
+                        <h3>Urdu</h3>
+                    </div>
+
+                    <div class="subject-card reveal">
+                        <i class="fas fa-mosque"></i>
+                        <h3>Islamic Studies</h3>
+                    </div>
+
+                    <div class="subject-card reveal">
+                        <i class="fas fa-palette"></i>
+                        <h3>Arts & Creativity</h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             LEARNING ENVIRONMENT
+        ====================================================== -->
+
+        <section class="section environment">
+
+            <div class="container environment-grid">
+
+                <div class="environment-image reveal">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85"
+                        alt="Students learning in a modern classroom">
+
+                </div>
+
+
+                <div class="environment-content reveal">
+
+                    <span>Our Learning Environment</span>
+
+                    <h2>
+                        Where Learning Becomes an Experience
+                    </h2>
+
+                    <p>
+                        At International School of Cordoba, we aim to make
+                        education engaging, meaningful and enjoyable.
+                        Students are encouraged to participate actively
+                        in their learning journey.
+                    </p>
+
+
+                    <div class="environment-points">
+
+                        <div>
+                            <i class="fas fa-circle-check"></i>
+                            <span>
+                                Supportive and welcoming classroom environment
+                            </span>
+                        </div>
+
+                        <div>
+                            <i class="fas fa-circle-check"></i>
+                            <span>
+                                Technology-supported learning experiences
+                            </span>
+                        </div>
+
+                        <div>
+                            <i class="fas fa-circle-check"></i>
+                            <span>
+                                Opportunities for creativity and exploration
+                            </span>
+                        </div>
+
+                        <div>
+                            <i class="fas fa-circle-check"></i>
+                            <span>
+                                Collaboration and group learning
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             ACTIVITIES
+        ====================================================== -->
+
+        <section class="section" id="activities">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>Beyond The Classroom</span>
+
+                    <h2>
+                        Learning, Creating & Growing Together
+                    </h2>
+
+                    <p>
+                        Activities help students discover their interests,
+                        develop confidence and build valuable life skills.
+                    </p>
+
+                </div>
+
+
+                <div class="activity-grid">
+
+
+                    <div class="activity-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=800&q=85"
+                            alt="Students doing art">
+
+                        <div class="activity-overlay">
+                            <h3>Art & Creativity</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=85"
+                            alt="Students playing sports">
+
+                        <div class="activity-overlay">
+                            <h3>Sports & Activities</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=85"
+                            alt="Students working together">
+
+                        <div class="activity-overlay">
+                            <h3>Group Learning</h3>
+                        </div>
+
+                    </div>
+
+
+                    <div class="activity-card reveal">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=85"
+                            alt="Science activity">
+
+                        <div class="activity-overlay">
+                            <h3>Science Activities</h3>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             GALLERY
+        ====================================================== -->
+
+        <section class="section section-light" id="gallery">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>Our Gallery</span>
+
+                    <h2>
+                        Moments From Our Learning Journey
+                    </h2>
+
+                    <p>
+                        A glimpse into the educational, creative and
+                        collaborative experiences of our students.
+                    </p>
+
+                </div>
+
+
+                <div class="gallery-grid">
+
+
+                    <!-- OFFICIAL SCHOOL BUILDING -->
+
+                    <div class="gallery-item reveal">
+
+                        <img src="cordoba.jpg"             
+                       alt="International School of Cordoba Building">
+
+                        <div class="gallery-overlay">
+                            <strong>Our School</strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- OFFICIAL LOGO -->
+
+                    <div class="gallery-item reveal">
+
+                        <img
+                            src="cordoba1.jpg"
+                            alt="Official Cordoba School Logo">
+
+                        <div class="gallery-overlay">
+                            <strong>Cordoba School</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="gallery-item reveal">
+
+                        <img src="cordoba4.jpg"
+                            alt="Students in classroom">
+
+                        <div class="gallery-overlay">
+                            <strong>Classroom Learning</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="gallery-item reveal">
+
+                        <img
+                            src="cordoba5.jpg"
+                            alt="Teacher and students">
+
+                        <div class="gallery-overlay">
+                            <strong>Teacher Led Learning</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="gallery-item reveal">
+
+                        <img
+                            src="cordoba2.jpg"
+                            alt="Students collaborating">
+
+                        <div class="gallery-overlay">
+                            <strong>Group Learning</strong>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="gallery-item reveal">
+
+                        <img
+                            src="cordoba6.jpg"
+                            alt="Computer learning">
+
+                        <div class="gallery-overlay">
+                            <strong>Computer Learning</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="gallery-item reveal">
+
+                        <img
+                            src="cordoba7.jpg"
+                            alt="Creative learning">
+
+                        <div class="gallery-overlay">
+                            <strong>Creative Activities</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="gallery-item reveal">
+
+                        <img
+                            src="cordoba8.jpg"
+                            alt="Student reading">
+
+                        <div class="gallery-overlay">
+                            <strong>Reading & Learning</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             CONTACT
+        ====================================================== -->
+
+        <section class="section" id="contact">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>Get In Touch</span>
+
+                    <h2>
+                        Contact International School of Cordoba
+                    </h2>
+
+                    <p>
+                        We welcome parents and visitors who would like to
+                        learn more about our school.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+
+                    <div class="contact-info reveal">
+
+                        <h2>
+                            Let's Connect
+                        </h2>
+
+                        <p>
+                            For school information, please contact
+                            International School of Cordoba using the
+                            details below.
+                        </p>
+
+
+                        <div class="contact-detail">
+
+                            <i class="fas fa-location-dot"></i>
+
+                            <div>
+                                <strong>Address</strong>
+
+                                <span>
+                                    Sui Gas Bazar, Canal Park, Muridke
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-detail">
+
+                            <i class="fas fa-envelope"></i>
+
+                            <div>
+                                <strong>Email</strong>
+
+                                <a href="mailto:mdk.cordoba@gmail.com">
+                                    mdk.cordoba@gmail.com
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-detail">
+
+                            <i class="fas fa-phone"></i>
+
+                            <div>
+                                <strong>Phone</strong>
+
+                                <a href="tel:0310655019">
+                                    0310655019
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-detail">
+
+                            <i class="fas fa-school"></i>
+
+                            <div>
+                                <strong>Classes</strong>
+
+                                <span>
+                                    Grade 1 to Grade 7
+                                </span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="map-box reveal">
+
+                        <div class="map-content">
+
+                            <div>
+
+                                <div class="map-pin">
+                                    <i class="fas fa-location-dot"></i>
+                                </div>
+
+                                <h3>
+                                    International School of Cordoba
+                                </h3>
+
+                                <p>
+                                    Sui Gas Bazar, Canal Park, Muridke
+                                </p>
+
+                                <a
+                                    href="https://www.google.com/maps/search/?api=1&query=International+School+of+Cordoba+Muridke"
+                                    target="_blank"
+                                    class="btn">
+
+                                    Open Location
+                                    <i class="fas fa-arrow-up-right-from-square"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <div class="footer-brand">
+
+                    <img
+                        src="cordoba1.jpg"
+                        alt="Cordoba School Logo">
+
+                    <h3>
+                        International School of Cordoba
+                    </h3>
+
+                    <p>
+                        Nurturing today's learners and preparing them
+                        with knowledge, confidence, creativity and
+                        strong character for tomorrow.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-col">
+
+                    <h4>Quick Links</h4>
+
+                    <a href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#academics">Academics</a>
+                    <a href="#activities">Activities</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact Us</a>
+
+                </div>
+
+
+                <div class="footer-col">
+
+                    <h4>Academics</h4>
+
+                    <a href="#academics">Grade 1</a>
+                    <a href="#academics">Grade 2</a>
+                    <a href="#academics">Grade 3</a>
+                    <a href="#academics">Grade 4</a>
+                    <a href="#academics">Grade 5</a>
+                    <a href="#academics">Grade 6</a>
+                    <a href="#academics">Grade 7</a>
+
+                </div>
+
+
+                <div class="footer-col footer-contact">
+
+                    <h4>Contact</h4>
+
+                    <p>
+                        <i class="fas fa-location-dot"></i>
+                        Sui Gas Bazar, Canal Park, Muridke
+                    </p>
+
+                    <p>
+                        <i class="fas fa-envelope"></i>
+                        mdk.cordoba@gmail.com
+                    </p>
+
+                    <p>
+                        <i class="fas fa-phone"></i>
+                        0310655019
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                © <span id="year"></span>
+                International School of Cordoba. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- BACK TO TOP -->
+
+    <button id="backTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+        /* =====================================================
+           MOBILE MENU
+        ===================================================== */
+
+        const menuBtn = document.getElementById("menuBtn");
+        const navLinks = document.getElementById("navLinks");
+
+        menuBtn.addEventListener("click", function () {
+
+            navLinks.classList.toggle("active");
+
+            const icon = menuBtn.querySelector("i");
+
+            if (navLinks.classList.contains("active")) {
+
+                icon.classList.remove("fa-bars");
+                icon.classList.add("fa-xmark");
+
+            } else {
+
+                icon.classList.remove("fa-xmark");
+                icon.classList.add("fa-bars");
+
+            }
+
+        });
+
+
+        /* Close mobile menu when link is clicked */
+
+        document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                navLinks.classList.remove("active");
+
+                const icon = menuBtn.querySelector("i");
+
+                icon.classList.remove("fa-xmark");
+                icon.classList.add("fa-bars");
+
+            });
+
+        });
+
+
+
+        /* =====================================================
+           SCROLL REVEAL ANIMATION
+        ===================================================== */
+
+        const revealElements =
+            document.querySelectorAll(".reveal");
+
+        const revealObserver =
+            new IntersectionObserver(
+
+                function(entries, observer) {
+
+                    entries.forEach(function(entry) {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.classList.add("active");
+
+                            observer.unobserve(entry.target);
+
+                        }
+
+                    });
+
+                },
+
+                {
+                    threshold: 0.12
+                }
+
+            );
+
+
+        revealElements.forEach(function(element) {
+
+            revealObserver.observe(element);
+
+        });
+
+
+
+        /* =====================================================
+           BACK TO TOP BUTTON
+        ===================================================== */
+
+        const backTop =
+            document.getElementById("backTop");
+
+        window.addEventListener("scroll", function() {
+
+            if (window.scrollY > 500) {
+
+                backTop.classList.add("show");
+
+            } else {
+
+                backTop.classList.remove("show");
+
+            }
+
+        });
+
+
+        backTop.addEventListener("click", function() {
+
+            window.scrollTo({
+
+                top: 0,
+
+                behavior: "smooth"
+
+            });
+
+        });
+
+
+
+        /* =====================================================
+           CURRENT YEAR
+        ===================================================== */
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+
+
+        /* =====================================================
+           SIMPLE IMAGE FALLBACK
+        ===================================================== */
+
+        document.querySelectorAll("img").forEach(function(image) {
+
+            image.addEventListener("error", function() {
+
+                console.log(
+                    "Image could not be loaded:",
+                    image.src
+                );
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
